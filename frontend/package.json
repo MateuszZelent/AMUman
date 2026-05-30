@@ -44,7 +44,7 @@
 		"flowbite-svelte": "^0.44.23",
 		"flowbite-svelte-icons": "^1.4.0",
 		"luxon": "^3.4.4",
-		"postcss": "^8.4.35",
+		"postcss": "^8.5.15",
 		"prettier": "^3.2.5",
 		"prettier-plugin-svelte": "^3.2.1",
 		"prismjs": "^1.29.0",
